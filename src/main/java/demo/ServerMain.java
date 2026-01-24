@@ -27,6 +27,8 @@ public class ServerMain {
 
         server.setHandler(context);
 
+        server.setStopTimeout(60000);
+		server.setStopAtShutdown(true);
         server.start();
         System.out.println("test url = http://localhost:8080/hello");
         server.join();
